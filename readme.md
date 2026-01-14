@@ -27,3 +27,10 @@ npm run build
 # Serve the build using express
 npm start
 ```
+
+To build for GitHub Pages (relative asset paths):
+
+```bash
+# Build for GitHub Pages
+npm run build:gh-pages
+```

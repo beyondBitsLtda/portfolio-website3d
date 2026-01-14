@@ -9,6 +9,7 @@ module.exports = {
         hashFunction: 'xxhash64',
         filename: 'bundle.[contenthash].js',
         path: path.resolve(__dirname, '../public'),
+        publicPath: process.env.PUBLIC_PATH || '/',
     },
     devtool: 'source-map',
     plugins: [
