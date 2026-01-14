@@ -4,6 +4,7 @@
     "scripts": {
         "start": "node server/index.ts",
         "build": "webpack --config ./bundler/webpack.prod.js",
+        "build:gh-pages": "PUBLIC_PATH=./ webpack --config ./bundler/webpack.prod.js",
         "dev": "webpack serve --config ./bundler/webpack.dev.js"
     },
     "dependencies": {
